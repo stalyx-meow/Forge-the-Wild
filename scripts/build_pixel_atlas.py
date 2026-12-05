@@ -1,4 +1,4 @@
-"""Build the original Industrial Era pixel atlas using Pillow."""
+"""Build the original Forge the Wild pixel atlas using Pillow."""
 import json
 import math
 import random

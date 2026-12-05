@@ -1,4 +1,4 @@
-# 工业纪元开发约束
+# Forge the Wild开发约束
 - 先读 README、GDD、DECISIONS、ROADMAP、TASKS、PROGRESS，再按任务读专项规格。用户明确决策优先于默认值；发现冲突记录并询问，不擅改玩法。
 - TypeScript strict、pnpm workspace、PixiJS v8、React、Node.js、Vite；模拟核心不得依赖 DOM、React、Pixi 或网络。单机 Worker 与服务器共享核心。
 - 服务器权威命令；禁止信任客户端库存、位置、伤害、权限。整数资源守恒，固定 tick，种子随机，稳定遍历。

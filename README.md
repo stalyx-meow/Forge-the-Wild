@@ -1,4 +1,4 @@
-# Forge the Wild · 工业纪元
+# Forge the Wild
 
 Forge the Wild 是一款俯视角的像素工业自动化游戏。从采集木材和矿石起步，造出第一座炉子，再把矿场、工厂、电网和铁路连成一片。
 

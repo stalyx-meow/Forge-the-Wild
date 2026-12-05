@@ -2,7 +2,8 @@ import { expect, test } from '@playwright/test';
 
 test('opens the real world from the home page and switches compact toolbar categories',async ({page})=>{
   await page.goto('/');
-  await expect(page.getByRole('heading',{name:'工业纪元'})).toBeVisible();
+  await expect(page).toHaveTitle('Forge the Wild');
+  await expect(page.getByRole('heading',{name:'Forge the Wild'})).toBeVisible();
   await expect(page.getByText('河谷试验场')).toHaveCount(0);
   const toolbar=page.getByRole('navigation',{name:'工区工具'});
   const controls=page.getByRole('complementary',{name:'勘测控制'});
@@ -80,7 +81,7 @@ for (const [width,height] of [[1280,720],[1920,1080],[2560,1440],[3440,1440]]) {
     page.on('pageerror',error=>errors.push(error.message));
     await page.setViewportSize({width,height});
     await page.goto('/?world=285');
-    await expect(page.getByRole('heading',{name:'工业纪元'})).toBeVisible();
+    await expect(page.getByRole('heading',{name:'Forge the Wild'})).toBeVisible();
     const map = page.locator('.survey-canvas canvas');
     await expect(map).toBeVisible();
     await expect(page.getByLabel('当前区块范围')).toHaveText('X −1…0 / Y −1…0');

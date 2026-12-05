@@ -163,7 +163,7 @@ const timer = setInterval(() => {
 server.on('close', () => clearInterval(timer));
 server.on('listening', () => {
   const address = server.address();
-  if (address && typeof address !== 'string') console.log(`Industrial Era preview listening on ws://127.0.0.1:${address.port}`);
+  if (address && typeof address !== 'string') console.log(`Forge the Wild preview listening on ws://127.0.0.1:${address.port}`);
 });
 
 function shutdown() {

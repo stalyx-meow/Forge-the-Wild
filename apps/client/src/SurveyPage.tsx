@@ -246,7 +246,7 @@ export function SurveyPage() {
     if(panel) {setActiveSystem(panel);setSystemsOpen(true);}
   }}>
     <header className="survey-top">
-      <h1><Factory size={20}/>工业纪元</h1>
+      <h1><Factory size={20}/>Forge the Wild</h1>
       <Button className={walking?'':'primary'} onClick={()=>walking?returnToSurvey():enterWorld(null)}>
         {walking?<ArrowLeft size={15}/>:<Compass size={15}/>}
         {walking?'返回勘测':'进入世界'}

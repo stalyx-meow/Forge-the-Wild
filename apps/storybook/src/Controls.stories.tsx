@@ -1,7 +1,7 @@
 import { Button, GameWindow, ItemSlot, Meter } from '@ie/ui-kit';
 import '@ie/ui-kit/style.css';
 
-export default { title: '工业纪元/界面组件' };
+export default { title: 'Forge the Wild/界面组件' };
 
 export const Controls = {
   render: () => <div style={{display:'grid',gap:12,maxWidth:260,padding:16,background:'var(--panel)'}}>
