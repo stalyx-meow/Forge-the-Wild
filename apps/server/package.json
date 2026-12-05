@@ -1,0 +1,14 @@
+{
+  "name": "@ie/server",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "ws": "8.18.3",
+    "@ie/protocol": "workspace:*",
+    "@ie/simulation": "workspace:*"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc --project tsconfig.json"
+  }
+}

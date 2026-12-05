@@ -1,0 +1,35 @@
+{
+  "name": "industrial-era",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @ie/client dev",
+    "dev:server": "pnpm --filter @ie/server dev",
+    "storybook": "pnpm --filter @ie/storybook dev",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "pnpm -r build",
+    "test:e2e": "playwright test",
+    "benchmark": "node scripts/benchmark.ts",
+    "benchmark:server": "node scripts/benchmark-server.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.1",
+    "eslint": "9.39.1",
+    "typescript-eslint": "8.48.1",
+    "@playwright/test": "1.57.0",
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@types/ws": "8.18.1",
+    "typescript": "5.9.3",
+    "vitest": "4.0.15",
+    "vite": "7.2.6",
+    "tsx": "4.21.0"
+  }
+}

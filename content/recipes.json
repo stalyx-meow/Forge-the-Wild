@@ -1,0 +1,1123 @@
+[
+  {
+    "id": "planks",
+    "machine": "workbench",
+    "inputs": {
+      "wood": 1
+    },
+    "outputs": {
+      "plank": 2
+    },
+    "seconds": 2,
+    "heatLevel": 0
+  },
+  {
+    "id": "charcoal",
+    "machine": "kiln",
+    "inputs": {
+      "wood": 2
+    },
+    "outputs": {
+      "charcoal": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "iron",
+    "machine": "furnace",
+    "inputs": {
+      "iron_ore": 2,
+      "charcoal": 1
+    },
+    "outputs": {
+      "iron_ingot": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "copper",
+    "machine": "furnace",
+    "inputs": {
+      "copper_ore": 2,
+      "charcoal": 1
+    },
+    "outputs": {
+      "copper_ingot": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "coke",
+    "machine": "coke_oven",
+    "inputs": {
+      "coal": 2
+    },
+    "outputs": {
+      "coke": 1
+    },
+    "seconds": 6,
+    "heatLevel": 0
+  },
+  {
+    "id": "simple_steel",
+    "machine": "blast_furnace",
+    "inputs": {
+      "iron_ore": 4,
+      "coke": 2
+    },
+    "outputs": {
+      "steel": 2
+    },
+    "seconds": 10,
+    "heatLevel": 0
+  },
+  {
+    "id": "pig_iron",
+    "machine": "industrial_furnace",
+    "inputs": {
+      "iron_concentrate": 4,
+      "coke": 1,
+      "limestone": 1
+    },
+    "outputs": {
+      "pig_iron": 3
+    },
+    "seconds": 8,
+    "heatLevel": 3
+  },
+  {
+    "id": "steel",
+    "machine": "steel_furnace",
+    "inputs": {
+      "pig_iron": 3
+    },
+    "outputs": {
+      "steel": 3
+    },
+    "seconds": 6,
+    "heatLevel": 3
+  },
+  {
+    "id": "plate",
+    "machine": "rolling_mill",
+    "inputs": {
+      "steel": 1
+    },
+    "outputs": {
+      "steel_plate": 1
+    },
+    "seconds": 3,
+    "heatLevel": 0
+  },
+  {
+    "id": "wire",
+    "machine": "rolling_mill",
+    "inputs": {
+      "copper_ingot": 1
+    },
+    "outputs": {
+      "copper_wire": 3
+    },
+    "seconds": 3,
+    "heatLevel": 0
+  },
+  {
+    "id": "gear",
+    "machine": "assembler",
+    "inputs": {
+      "steel_plate": 2
+    },
+    "outputs": {
+      "gear": 1
+    },
+    "seconds": 4,
+    "heatLevel": 0
+  },
+  {
+    "id": "motor",
+    "machine": "assembler",
+    "inputs": {
+      "gear": 1,
+      "copper_wire": 4,
+      "steel_plate": 1
+    },
+    "outputs": {
+      "motor": 1
+    },
+    "seconds": 6,
+    "heatLevel": 0
+  },
+  {
+    "id": "refine",
+    "machine": "refinery",
+    "inputs": {
+      "crude_oil": 10
+    },
+    "outputs": {
+      "light_oil": 4,
+      "heavy_oil": 4,
+      "gas": 2
+    },
+    "seconds": 10,
+    "heatLevel": 0
+  },
+  {
+    "id": "plastic",
+    "machine": "chemical_plant",
+    "inputs": {
+      "light_oil": 4
+    },
+    "outputs": {
+      "plastic": 2
+    },
+    "seconds": 5,
+    "heatLevel": 0
+  },
+  {
+    "id": "circuit",
+    "machine": "assembler",
+    "inputs": {
+      "copper_wire": 2,
+      "plastic": 1,
+      "silicon": 1
+    },
+    "outputs": {
+      "circuit": 1
+    },
+    "seconds": 5,
+    "heatLevel": 0
+  },
+  {
+    "id": "food",
+    "machine": "food_plant",
+    "inputs": {
+      "wheat": 2
+    },
+    "outputs": {
+      "food": 1
+    },
+    "seconds": 3,
+    "heatLevel": 0
+  },
+  {
+    "id": "silicon",
+    "machine": "furnace",
+    "inputs": {
+      "quartz": 2,
+      "charcoal": 1
+    },
+    "outputs": {
+      "silicon": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "pipe",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 1
+    },
+    "outputs": {
+      "item_pipe": 2
+    },
+    "seconds": 2,
+    "heatLevel": 0
+  },
+  {
+    "id": "mine_build",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 8,
+      "gear": 2
+    },
+    "outputs": {
+      "mine": 1
+    },
+    "seconds": 10,
+    "heatLevel": 0
+  },
+  {
+    "id": "gear_hand",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 2
+    },
+    "outputs": {
+      "gear": 1
+    },
+    "seconds": 4,
+    "heatLevel": 0
+  },
+  {
+    "id": "generator_build",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 8,
+      "copper_wire": 4
+    },
+    "outputs": {
+      "generator": 1
+    },
+    "seconds": 10,
+    "heatLevel": 0
+  },
+  {
+    "id": "wire_hand",
+    "machine": "workbench",
+    "inputs": {
+      "copper_ingot": 1
+    },
+    "outputs": {
+      "copper_wire": 2
+    },
+    "seconds": 3,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_workbench",
+    "machine": "workbench",
+    "inputs": {
+      "wood": 4,
+      "stone": 2
+    },
+    "outputs": {
+      "workbench": 1
+    },
+    "seconds": 2,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_kiln",
+    "machine": "workbench",
+    "inputs": {
+      "stone": 4,
+      "wood": 2
+    },
+    "outputs": {
+      "kiln": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_furnace",
+    "machine": "workbench",
+    "inputs": {
+      "stone": 4,
+      "wood": 2
+    },
+    "outputs": {
+      "furnace": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_coke_oven",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 8,
+      "copper_wire": 2
+    },
+    "outputs": {
+      "coke_oven": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_blast_furnace",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 8,
+      "copper_wire": 2
+    },
+    "outputs": {
+      "blast_furnace": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_industrial_furnace",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 8,
+      "copper_wire": 2
+    },
+    "outputs": {
+      "industrial_furnace": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_steel_furnace",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 8,
+      "copper_wire": 2
+    },
+    "outputs": {
+      "steel_furnace": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_assembler",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 8,
+      "copper_wire": 2
+    },
+    "outputs": {
+      "assembler": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_rolling_mill",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 8,
+      "copper_wire": 2
+    },
+    "outputs": {
+      "rolling_mill": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_refinery",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 8,
+      "copper_wire": 2
+    },
+    "outputs": {
+      "refinery": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_chemical_plant",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 8,
+      "copper_wire": 2
+    },
+    "outputs": {
+      "chemical_plant": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_food_plant",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 8,
+      "copper_wire": 2
+    },
+    "outputs": {
+      "food_plant": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_warehouse",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 8,
+      "copper_wire": 2
+    },
+    "outputs": {
+      "warehouse": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_forestry",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 8,
+      "copper_wire": 2
+    },
+    "outputs": {
+      "forestry": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_battery",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 8,
+      "copper_wire": 2
+    },
+    "outputs": {
+      "battery": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_farm",
+    "machine": "workbench",
+    "inputs": {
+      "stone": 4,
+      "wood": 2
+    },
+    "outputs": {
+      "farm": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_boiler",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 8,
+      "copper_wire": 2
+    },
+    "outputs": {
+      "boiler": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_turbine",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 8,
+      "copper_wire": 2
+    },
+    "outputs": {
+      "turbine": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_robot_station",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 8,
+      "copper_wire": 2
+    },
+    "outputs": {
+      "robot_station": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_rail_station",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 8,
+      "copper_wire": 2
+    },
+    "outputs": {
+      "rail_station": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "stone_pickaxe",
+    "machine": "workbench",
+    "inputs": {
+      "wood": 1,
+      "stone": 2
+    },
+    "outputs": {
+      "stone_pickaxe": 1
+    },
+    "seconds": 2,
+    "heatLevel": 0
+  },
+  {
+    "id": "stone_axe",
+    "machine": "workbench",
+    "inputs": {
+      "wood": 1,
+      "stone": 2
+    },
+    "outputs": {
+      "stone_axe": 1
+    },
+    "seconds": 2,
+    "heatLevel": 0
+  },
+  {
+    "id": "stone_brick",
+    "machine": "workbench",
+    "inputs": {
+      "stone": 2
+    },
+    "outputs": {
+      "stone_brick": 1
+    },
+    "seconds": 2,
+    "heatLevel": 0
+  },
+  {
+    "id": "wire_build",
+    "machine": "workbench",
+    "inputs": {
+      "copper_wire": 1
+    },
+    "outputs": {
+      "power_line": 4
+    },
+    "seconds": 2,
+    "heatLevel": 0
+  },
+  {
+    "id": "liquid_pipe_build",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 1
+    },
+    "outputs": {
+      "liquid_pipe": 2
+    },
+    "seconds": 2,
+    "heatLevel": 0
+  },
+  {
+    "id": "gas_pipe_build",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 1
+    },
+    "outputs": {
+      "gas_pipe": 2
+    },
+    "seconds": 2,
+    "heatLevel": 0
+  },
+  {
+    "id": "heat_pipe_build",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 1,
+      "charcoal": 1
+    },
+    "outputs": {
+      "heat_pipe": 2
+    },
+    "seconds": 2,
+    "heatLevel": 0
+  },
+  {
+    "id": "smart_pipe_build",
+    "machine": "workbench",
+    "inputs": {
+      "item_pipe": 2,
+      "circuit": 1
+    },
+    "outputs": {
+      "smart_pipe": 2
+    },
+    "seconds": 2,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_heat_source",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 4,
+      "stone": 6
+    },
+    "outputs": {
+      "heat_source": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_heat_exchanger",
+    "machine": "workbench",
+    "inputs": {
+      "steel": 2,
+      "copper_ingot": 2
+    },
+    "outputs": {
+      "heat_exchanger": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_water_pump",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 3,
+      "copper_ingot": 2
+    },
+    "outputs": {
+      "water_pump": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_solar_panel",
+    "machine": "workbench",
+    "inputs": {
+      "steel_plate": 2,
+      "silicon": 2,
+      "copper_wire": 4
+    },
+    "outputs": {
+      "solar_panel": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_wind_turbine",
+    "machine": "workbench",
+    "inputs": {
+      "steel_plate": 4,
+      "gear": 2,
+      "motor": 1
+    },
+    "outputs": {
+      "wind_turbine": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_seeder",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 3,
+      "gear": 1
+    },
+    "outputs": {
+      "seeder": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_harvester",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 4,
+      "gear": 2
+    },
+    "outputs": {
+      "harvester": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_wall",
+    "machine": "workbench",
+    "inputs": {
+      "stone_brick": 2
+    },
+    "outputs": {
+      "wall": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_turret",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 6,
+      "gear": 2
+    },
+    "outputs": {
+      "turret": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "hand_ammo",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 1,
+      "charcoal": 1
+    },
+    "outputs": {
+      "turret_ammo": 4
+    },
+    "seconds": 3,
+    "heatLevel": 0
+  },
+  {
+    "id": "repair_pack",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 1,
+      "plank": 2
+    },
+    "outputs": {
+      "repair_kit": 1
+    },
+    "seconds": 3,
+    "heatLevel": 0
+  },
+  {
+    "id": "hand_tracks",
+    "machine": "workbench",
+    "inputs": {
+      "steel": 1,
+      "plank": 2
+    },
+    "outputs": {
+      "rail_track": 4
+    },
+    "seconds": 3,
+    "heatLevel": 0
+  },
+  {
+    "id": "freight_locomotive",
+    "machine": "assembler",
+    "inputs": {
+      "steel_plate": 4,
+      "motor": 2,
+      "circuit": 1
+    },
+    "outputs": {
+      "rail_train": 1
+    },
+    "seconds": 12,
+    "heatLevel": 0
+  },
+  {
+    "id": "blueprint_control",
+    "machine": "assembler",
+    "inputs": {
+      "circuit": 2,
+      "steel_plate": 1
+    },
+    "outputs": {
+      "blueprint_chip": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_crusher",
+    "machine": "workbench",
+    "inputs": {
+      "iron_ingot": 6,
+      "gear": 2
+    },
+    "outputs": {
+      "crusher": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_washer",
+    "machine": "workbench",
+    "inputs": {
+      "steel": 4,
+      "motor": 1
+    },
+    "outputs": {
+      "washer": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_construction_kiln",
+    "machine": "workbench",
+    "inputs": {
+      "steel": 6,
+      "stone_brick": 6
+    },
+    "outputs": {
+      "construction_kiln": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_mixer",
+    "machine": "workbench",
+    "inputs": {
+      "steel": 3,
+      "motor": 1
+    },
+    "outputs": {
+      "mixer": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_oil_well",
+    "machine": "workbench",
+    "inputs": {
+      "steel": 6,
+      "motor": 2,
+      "gear": 2
+    },
+    "outputs": {
+      "oil_well": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_electrolyzer",
+    "machine": "workbench",
+    "inputs": {
+      "steel_plate": 4,
+      "copper_wire": 4,
+      "circuit": 2
+    },
+    "outputs": {
+      "electrolyzer": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_reactor",
+    "machine": "workbench",
+    "inputs": {
+      "steel_plate": 10,
+      "controller": 4,
+      "concrete": 6
+    },
+    "outputs": {
+      "reactor": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "build_aluminum_smelter",
+    "machine": "workbench",
+    "inputs": {
+      "steel_plate": 4,
+      "motor": 1
+    },
+    "outputs": {
+      "aluminum_smelter": 1
+    },
+    "seconds": 8,
+    "heatLevel": 0
+  },
+  {
+    "id": "concentrate_dry",
+    "machine": "crusher",
+    "inputs": {
+      "iron_ore": 2
+    },
+    "outputs": {
+      "iron_concentrate": 1
+    },
+    "seconds": 4,
+    "heatLevel": 0
+  },
+  {
+    "id": "concentrate_wet",
+    "machine": "washer",
+    "inputs": {
+      "iron_ore": 3,
+      "water": 2
+    },
+    "outputs": {
+      "iron_concentrate": 2
+    },
+    "seconds": 5,
+    "heatLevel": 0
+  },
+  {
+    "id": "lime",
+    "machine": "construction_kiln",
+    "inputs": {
+      "limestone": 2
+    },
+    "outputs": {
+      "lime": 1
+    },
+    "seconds": 4,
+    "heatLevel": 1
+  },
+  {
+    "id": "cement",
+    "machine": "construction_kiln",
+    "inputs": {
+      "lime": 1,
+      "stone": 2
+    },
+    "outputs": {
+      "cement": 2
+    },
+    "seconds": 6,
+    "heatLevel": 2
+  },
+  {
+    "id": "glass",
+    "machine": "construction_kiln",
+    "inputs": {
+      "quartz": 2
+    },
+    "outputs": {
+      "glass": 1
+    },
+    "seconds": 6,
+    "heatLevel": 2
+  },
+  {
+    "id": "concrete",
+    "machine": "mixer",
+    "inputs": {
+      "cement": 1,
+      "water": 2,
+      "sand": 2
+    },
+    "outputs": {
+      "concrete": 2
+    },
+    "seconds": 5,
+    "heatLevel": 0
+  },
+  {
+    "id": "crude_lubricant",
+    "machine": "chemical_plant",
+    "inputs": {
+      "heavy_oil": 3
+    },
+    "outputs": {
+      "lubricant": 2
+    },
+    "seconds": 4,
+    "heatLevel": 0
+  },
+  {
+    "id": "electrolysis",
+    "machine": "electrolyzer",
+    "inputs": {
+      "water": 4
+    },
+    "outputs": {
+      "hydrogen": 2,
+      "oxygen_gas": 2
+    },
+    "seconds": 5,
+    "heatLevel": 0
+  },
+  {
+    "id": "aluminum",
+    "machine": "aluminum_smelter",
+    "inputs": {
+      "bauxite": 2
+    },
+    "outputs": {
+      "aluminum": 1
+    },
+    "seconds": 6,
+    "heatLevel": 3
+  },
+  {
+    "id": "steel_beam",
+    "machine": "rolling_mill",
+    "inputs": {
+      "steel": 2
+    },
+    "outputs": {
+      "steel_beam": 1
+    },
+    "seconds": 5,
+    "heatLevel": 0
+  },
+  {
+    "id": "bearing",
+    "machine": "assembler",
+    "inputs": {
+      "steel_plate": 1,
+      "lubricant": 1
+    },
+    "outputs": {
+      "bearing": 2
+    },
+    "seconds": 4,
+    "heatLevel": 0
+  },
+  {
+    "id": "electrical_cable",
+    "machine": "assembler",
+    "inputs": {
+      "copper_wire": 2,
+      "plastic": 1
+    },
+    "outputs": {
+      "cable": 2
+    },
+    "seconds": 3,
+    "heatLevel": 0
+  },
+  {
+    "id": "controller",
+    "machine": "assembler",
+    "inputs": {
+      "circuit": 2,
+      "cable": 2,
+      "aluminum": 1
+    },
+    "outputs": {
+      "controller": 1
+    },
+    "seconds": 7,
+    "heatLevel": 0
+  },
+  {
+    "id": "reactor_fuel",
+    "machine": "assembler",
+    "inputs": {
+      "uranium_ore": 2,
+      "steel_plate": 1
+    },
+    "outputs": {
+      "uranium_fuel": 1
+    },
+    "seconds": 10,
+    "heatLevel": 0
+  },
+  {
+    "id": "construction_robot",
+    "machine": "assembler",
+    "inputs": {
+      "steel_plate": 2,
+      "motor": 1,
+      "controller": 1
+    },
+    "outputs": {
+      "robot": 1
+    },
+    "seconds": 10,
+    "heatLevel": 0
+  }
+]

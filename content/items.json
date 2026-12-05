@@ -1,0 +1,850 @@
+[
+  {
+    "id": "workbench",
+    "name": "工作台",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/workbench.png",
+    "description": "用来手工制作工具、材料和基础设备的工位。"
+  },
+  {
+    "id": "kiln",
+    "name": "炭化炉",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/kiln.png",
+    "description": "把木材炭化成木炭，为早期冶炼备料。"
+  },
+  {
+    "id": "furnace",
+    "name": "简易熔炉",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/furnace.png",
+    "description": "以木炭为燃料，冶炼铁矿、铜矿，也能加工石英。"
+  },
+  {
+    "id": "coke_oven",
+    "name": "焦炉",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/coke_oven.png",
+    "description": "把煤炭炼成焦炭，为高炉供料。"
+  },
+  {
+    "id": "blast_furnace",
+    "name": "高炉",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/blast_furnace.png",
+    "description": "消耗铁矿和焦炭，直接产出钢材。"
+  },
+  {
+    "id": "industrial_furnace",
+    "name": "工业高炉",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/industrial_furnace.png",
+    "description": "用铁精矿、焦炭和石灰石冶炼生铁。"
+  },
+  {
+    "id": "steel_furnace",
+    "name": "炼钢炉",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/steel_furnace.png",
+    "description": "将生铁精炼成可供轧制的钢材。"
+  },
+  {
+    "id": "assembler",
+    "name": "装配机",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/assembler.png",
+    "description": "把金属件、线材和电子元件装成机械或设备。"
+  },
+  {
+    "id": "rolling_mill",
+    "name": "轧机",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/rolling_mill.png",
+    "description": "压轧金属，用来生产钢板、钢梁和铜线。"
+  },
+  {
+    "id": "refinery",
+    "name": "炼油厂",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/refinery.png",
+    "description": "把原油分成轻油、重油和气体。"
+  },
+  {
+    "id": "chemical_plant",
+    "name": "化工厂",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/chemical_plant.png",
+    "description": "从油品加工塑料、润滑油等化工材料。"
+  },
+  {
+    "id": "food_plant",
+    "name": "食品厂",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/food_plant.png",
+    "description": "把收获的小麦加工成可食用的食品。"
+  },
+  {
+    "id": "warehouse",
+    "name": "仓库",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/warehouse.png",
+    "description": "缓存物资，可从背包装卸，也可接管道收发。"
+  },
+  {
+    "id": "mine",
+    "name": "矿场",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/mine.png",
+    "description": "开采占地内的矿脉，将矿石送入输出缓存。"
+  },
+  {
+    "id": "forestry",
+    "name": "林场",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/forestry.png",
+    "description": "采伐附近树木，将木材送入输出缓存。"
+  },
+  {
+    "id": "generator",
+    "name": "直燃发电机",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/generator.png",
+    "description": "燃烧煤炭或木炭，为接入的电网供电。"
+  },
+  {
+    "id": "battery",
+    "name": "储能站",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/battery.png",
+    "description": "储存电网富余电力，在供电不足时放电。"
+  },
+  {
+    "id": "farm",
+    "name": "农田",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/farm.png",
+    "description": "播下麦种并供水后，长出小麦和新的麦种。"
+  },
+  {
+    "id": "boiler",
+    "name": "锅炉",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/boiler.png",
+    "description": "利用水和热能产生蒸汽，供汽轮机使用。"
+  },
+  {
+    "id": "turbine",
+    "name": "汽轮机",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/turbine.png",
+    "description": "消耗蒸汽发电，需要接入电网才能供电。"
+  },
+  {
+    "id": "robot_station",
+    "name": "机器人站",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/robot_station.png",
+    "description": "部署蓝图施工的工位，可补给机器人和维修物资。"
+  },
+  {
+    "id": "rail_station",
+    "name": "铁路站",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/rail_station.png",
+    "description": "在货运列车与工区之间收发物资，需接入轨道。"
+  },
+  {
+    "id": "wood",
+    "name": "wood",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/wood.png",
+    "description": "采伐树木获得，可制成木板、工具和木炭。"
+  },
+  {
+    "id": "plank",
+    "name": "plank",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/plank.png",
+    "description": "木材加工后的板料，可用于手工制作基础设备。"
+  },
+  {
+    "id": "charcoal",
+    "name": "charcoal",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/charcoal.png",
+    "description": "木材在炭化炉中制成，可为简易熔炉或发电机供燃料。"
+  },
+  {
+    "id": "iron_ore",
+    "name": "iron_ore",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/iron_ore.png",
+    "description": "从矿脉开采的铁矿石，可直接冶炼或先选矿提纯。"
+  },
+  {
+    "id": "iron_ingot",
+    "name": "iron_ingot",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/iron_ingot.png",
+    "description": "铁矿冶炼成的金属锭，用于制作齿轮和基础设备。"
+  },
+  {
+    "id": "copper_ore",
+    "name": "copper_ore",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/copper_ore.png",
+    "description": "从矿脉开采的铜矿石，可在简易熔炉制成铜锭。"
+  },
+  {
+    "id": "copper_ingot",
+    "name": "copper_ingot",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/copper_ingot.png",
+    "description": "冶炼后的铜料，可加工成导电铜线。"
+  },
+  {
+    "id": "coal",
+    "name": "coal",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/coal.png",
+    "description": "从煤矿开采的固体燃料，可直接燃烧或制成焦炭。"
+  },
+  {
+    "id": "coke",
+    "name": "coke",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/coke.png",
+    "description": "煤炭炼成的冶金燃料，供高炉炼钢或冶炼生铁。"
+  },
+  {
+    "id": "steel",
+    "name": "steel",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/steel.png",
+    "description": "高炉和炼钢炉产出的金属，可进一步轧成钢板或钢梁。"
+  },
+  {
+    "id": "limestone",
+    "name": "limestone",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/limestone.png",
+    "description": "用于冶炼生铁的矿物，也可在工业窑炉中烧成石灰。"
+  },
+  {
+    "id": "pig_iron",
+    "name": "pig_iron",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/pig_iron.png",
+    "description": "工业高炉产出的粗铁，可送入炼钢炉精炼。"
+  },
+  {
+    "id": "steel_plate",
+    "name": "steel_plate",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/steel_plate.png",
+    "description": "钢材轧制成的板料，用于设备外壳和机械零件。"
+  },
+  {
+    "id": "copper_wire",
+    "name": "copper_wire",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/copper_wire.png",
+    "description": "从铜锭拉制的导线，用于电机、电路板和线缆。"
+  },
+  {
+    "id": "gear",
+    "name": "gear",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/gear.png",
+    "description": "用于传递转动的齿形零件，是电机和多种设备的部件。"
+  },
+  {
+    "id": "motor",
+    "name": "motor",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/motor.png",
+    "description": "提供机械动力的组件，用于列车、机器人等设备。"
+  },
+  {
+    "id": "crude_oil",
+    "name": "crude_oil",
+    "kind": "liquid",
+    "stack": 1,
+    "asset": "items/crude_oil.png",
+    "description": "从油井抽出的石油，送入炼油厂可分离出不同馏分。"
+  },
+  {
+    "id": "light_oil",
+    "name": "light_oil",
+    "kind": "liquid",
+    "stack": 1,
+    "asset": "items/light_oil.png",
+    "description": "炼油产出的轻质油料，可在化工厂加工成塑料。"
+  },
+  {
+    "id": "heavy_oil",
+    "name": "heavy_oil",
+    "kind": "liquid",
+    "stack": 1,
+    "asset": "items/heavy_oil.png",
+    "description": "炼油产出的重质油料，可在化工厂加工成润滑油。"
+  },
+  {
+    "id": "gas",
+    "name": "gas",
+    "kind": "gas",
+    "stack": 1,
+    "asset": "items/gas.png",
+    "description": "炼油时分离出的气态副产物，可用气体管输送。"
+  },
+  {
+    "id": "plastic",
+    "name": "plastic",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/plastic.png",
+    "description": "由轻油制成，常用于电子元件和导线绝缘。"
+  },
+  {
+    "id": "silicon",
+    "name": "silicon",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/silicon.png",
+    "description": "石英在简易熔炉中加工成的硅材，用于制作电路板。"
+  },
+  {
+    "id": "circuit",
+    "name": "circuit",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/circuit.png",
+    "description": "由铜线、塑料和硅片制成，用于控制与自动化设备。"
+  },
+  {
+    "id": "wheat",
+    "name": "wheat",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/wheat.png",
+    "description": "农田收获的粮食作物，可在食品厂加工。"
+  },
+  {
+    "id": "food",
+    "name": "food",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/food.png",
+    "description": "小麦加工成的食品，食用后恢复饥饿值。"
+  },
+  {
+    "id": "quartz",
+    "name": "quartz",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/quartz.png",
+    "description": "可加工成硅片或在工业窑炉中烧成玻璃的矿物。"
+  },
+  {
+    "id": "item_pipe",
+    "name": "item_pipe",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/item_pipe.png",
+    "description": "按铺设方向逐格输送固体物品，可设置物品过滤。"
+  },
+  {
+    "id": "stone",
+    "name": "stone",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/stone.png",
+    "description": "可从地表采集的石料，用于制作工具、石砖和水泥。"
+  },
+  {
+    "id": "stone_pickaxe",
+    "name": "石镐",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/stone_pickaxe.png",
+    "description": "用来开采矿石的石制工具，可提高相关采集量。"
+  },
+  {
+    "id": "stone_axe",
+    "name": "石斧",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/stone_axe.png",
+    "description": "用于砍伐树木的石制工具，可提高木材采集量。"
+  },
+  {
+    "id": "stone_brick",
+    "name": "石砖",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/stone_brick.png",
+    "description": "石头加工成的砌块，可用于围墙和工业窑炉。"
+  },
+  {
+    "id": "berries",
+    "name": "野莓",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/berries.png",
+    "description": "野外采集的浆果，可以直接食用来恢复饥饿值。"
+  },
+  {
+    "id": "power_line",
+    "name": "电缆",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/power_line.png",
+    "description": "连接电网与设备端口，在同一电网内输送电力。"
+  },
+  {
+    "id": "liquid_pipe",
+    "name": "液体管",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/liquid_pipe.png",
+    "description": "输送水、原油等液体的管道，按箭头方向铺设。"
+  },
+  {
+    "id": "gas_pipe",
+    "name": "气体管",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/gas_pipe.png",
+    "description": "输送蒸汽和其他气体的管道，按箭头方向铺设。"
+  },
+  {
+    "id": "heat_pipe",
+    "name": "热管",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/heat_pipe.png",
+    "description": "将热能送往锅炉或有热级要求的设备。"
+  },
+  {
+    "id": "smart_pipe",
+    "name": "智能物品管",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/smart_pipe.png",
+    "description": "把固体物品沿相连的管网送往能接收它的设备。"
+  },
+  {
+    "id": "water",
+    "name": "水",
+    "kind": "liquid",
+    "stack": 100,
+    "asset": "items/water.png",
+    "description": "取水泵抽出的液体，用于灌溉、锅炉、洗选和电解。"
+  },
+  {
+    "id": "steam",
+    "name": "蒸汽",
+    "kind": "gas",
+    "stack": 100,
+    "asset": "items/steam.png",
+    "description": "锅炉产生的气体工质，可送入汽轮机发电。"
+  },
+  {
+    "id": "heat_low",
+    "name": "低温热能",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/heat_low.png",
+    "description": "低温热能，可经热管送到能接收该温级的设备。"
+  },
+  {
+    "id": "heat_medium",
+    "name": "中温热能",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/heat_medium.png",
+    "description": "中温热能，可用于相应工序，也可换成低温热能。"
+  },
+  {
+    "id": "heat_high",
+    "name": "高温热能",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/heat_high.png",
+    "description": "加热炉或反应堆产出的高温热能，可供高温加工或换热。"
+  },
+  {
+    "id": "wheat_seed",
+    "name": "麦种",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/wheat_seed.png",
+    "description": "用于播种小麦，成熟收获时可获得新的麦种。"
+  },
+  {
+    "id": "heat_source",
+    "name": "燃料加热炉",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/heat_source.png",
+    "description": "燃烧煤炭或木炭产生高温热能，可接热管输出。"
+  },
+  {
+    "id": "heat_exchanger",
+    "name": "热能换热器",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/heat_exchanger.png",
+    "description": "将高温热能降为中温，或将中温降为低温。"
+  },
+  {
+    "id": "water_pump",
+    "name": "取水泵",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/water_pump.png",
+    "description": "从附近的河湖抽水，将水送入输出缓存。"
+  },
+  {
+    "id": "solar_panel",
+    "name": "光伏阵列",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/solar_panel.png",
+    "description": "产生太阳能电力，可接电缆向工区供电。"
+  },
+  {
+    "id": "wind_turbine",
+    "name": "风机",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/wind_turbine.png",
+    "description": "利用风力发电，可接电缆向工区供电。"
+  },
+  {
+    "id": "rail_track",
+    "name": "轨道",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/rail_track.png",
+    "description": "铺在地面的铁路，可供货运列车行驶并连接车站。"
+  },
+  {
+    "id": "rail_train",
+    "name": "货运列车",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/rail_train.png",
+    "description": "在已相连的车站之间沿轨道运送指定货物。"
+  },
+  {
+    "id": "turret_ammo",
+    "name": "防御弹药",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/turret_ammo.png",
+    "description": "供防御塔使用的弹药，装入后会随开火消耗。"
+  },
+  {
+    "id": "repair_kit",
+    "name": "维修包",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/repair_kit.png",
+    "description": "用于修复受损的工区设备。"
+  },
+  {
+    "id": "blueprint_chip",
+    "name": "蓝图控制器",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/blueprint_chip.png",
+    "description": "用电路板和钢板制成的蓝图控制组件。"
+  },
+  {
+    "id": "seeder",
+    "name": "播种机",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/seeder.png",
+    "description": "将麦种自动补给给附近的己方农田。"
+  },
+  {
+    "id": "harvester",
+    "name": "收割机",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/harvester.png",
+    "description": "把附近己方农田的收成收进自己的输出缓存。"
+  },
+  {
+    "id": "wall",
+    "name": "工区围墙",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/wall.png",
+    "description": "布置在工区边界的防御设施，可阻挡敌人通行。"
+  },
+  {
+    "id": "turret",
+    "name": "防御塔",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/turret.png",
+    "description": "装入防御弹药后可自动防守附近工区。"
+  },
+  {
+    "id": "bauxite",
+    "name": "铝矿",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/bauxite.png",
+    "description": "提供铝的矿石，可送入铝熔炉加工。"
+  },
+  {
+    "id": "sand",
+    "name": "砂",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/sand.png",
+    "description": "制作混凝土时与水泥和水混合的砂料。"
+  },
+  {
+    "id": "uranium_ore",
+    "name": "铀矿",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/uranium_ore.png",
+    "description": "用于制作反应堆燃料的矿物。"
+  },
+  {
+    "id": "iron_concentrate",
+    "name": "铁精矿",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/iron_concentrate.png",
+    "description": "铁矿破碎或洗选后得到的精矿，是冶炼生铁的原料。"
+  },
+  {
+    "id": "lime",
+    "name": "石灰",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/lime.png",
+    "description": "煅烧石灰石得到的材料，可与石头一起制成水泥。"
+  },
+  {
+    "id": "cement",
+    "name": "水泥",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/cement.png",
+    "description": "用于拌制混凝土的粉料，需与水和砂混合。"
+  },
+  {
+    "id": "concrete",
+    "name": "混凝土",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/concrete.png",
+    "description": "由水泥、砂和水拌制，是反应堆的建造材料。"
+  },
+  {
+    "id": "glass",
+    "name": "玻璃",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/glass.png",
+    "description": "石英在工业窑炉中烧制得到的透明材料。"
+  },
+  {
+    "id": "aluminum",
+    "name": "铝材",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/aluminum.png",
+    "description": "铝矿熔炼出的轻质金属，可用于制造控制器。"
+  },
+  {
+    "id": "lubricant",
+    "name": "润滑油",
+    "kind": "liquid",
+    "stack": 100,
+    "asset": "items/lubricant.png",
+    "description": "重油加工出的液体，用于装配轴承。"
+  },
+  {
+    "id": "hydrogen",
+    "name": "氢气",
+    "kind": "gas",
+    "stack": 100,
+    "asset": "items/hydrogen.png",
+    "description": "电解水时与氧气一起产生的气体，可用气管输送。"
+  },
+  {
+    "id": "oxygen_gas",
+    "name": "氧气",
+    "kind": "gas",
+    "stack": 100,
+    "asset": "items/oxygen_gas.png",
+    "description": "电解水时产出的氧气，可用气管输送。"
+  },
+  {
+    "id": "urethane_pack",
+    "name": "聚合物套件",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/urethane_pack.png",
+    "description": "一组聚合物制成的工业套件。"
+  },
+  {
+    "id": "steel_beam",
+    "name": "钢梁",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/steel_beam.png",
+    "description": "由钢材轧制成的型钢构件。"
+  },
+  {
+    "id": "bearing",
+    "name": "轴承",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/bearing.png",
+    "description": "由钢板和润滑油制成的转轴支撑件。"
+  },
+  {
+    "id": "uranium_fuel",
+    "name": "核燃料",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/uranium_fuel.png",
+    "description": "装入反应堆后可产生高温热能的燃料。"
+  },
+  {
+    "id": "controller",
+    "name": "控制器",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/controller.png",
+    "description": "由电路板、绝缘电缆和铝材组成的控制部件。"
+  },
+  {
+    "id": "cable",
+    "name": "绝缘电缆",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/cable.png",
+    "description": "用塑料包覆铜线做成的线材，可用于制造控制器。"
+  },
+  {
+    "id": "robot",
+    "name": "建筑机器人",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/robot.png",
+    "description": "用于执行蓝图施工任务的工区机器人。"
+  },
+  {
+    "id": "crusher",
+    "name": "破碎机",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/crusher.png",
+    "description": "将铁矿石破碎成铁精矿，无需加水洗选。"
+  },
+  {
+    "id": "washer",
+    "name": "洗选机",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/washer.png",
+    "description": "用水洗选铁矿石，产出可供冶炼的铁精矿。"
+  },
+  {
+    "id": "construction_kiln",
+    "name": "工业窑炉",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/construction_kiln.png",
+    "description": "烧制石灰、水泥和玻璃等建材的设备。"
+  },
+  {
+    "id": "mixer",
+    "name": "搅拌机",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/mixer.png",
+    "description": "按配方混合水泥、砂和水，产出混凝土。"
+  },
+  {
+    "id": "oil_well",
+    "name": "油井",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/oil_well.png",
+    "description": "从占地内的油藏抽取原油，可接液体管。"
+  },
+  {
+    "id": "electrolyzer",
+    "name": "电解机",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/electrolyzer.png",
+    "description": "消耗电力分解水，分别产出氢气与氧气。"
+  },
+  {
+    "id": "reactor",
+    "name": "反应堆",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/reactor.png",
+    "description": "消耗核燃料并持续输出高温热能。"
+  },
+  {
+    "id": "aluminum_smelter",
+    "name": "铝熔炉",
+    "kind": "solid",
+    "stack": 100,
+    "asset": "items/aluminum_smelter.png",
+    "description": "把铝矿熔炼成可用于装配的铝材。"
+  }
+]

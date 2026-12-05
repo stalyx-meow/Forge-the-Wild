@@ -1,0 +1,3 @@
+# 浅色现代工业 UI
+背景 #F5F4EE，面板 #FDFCF8，次级 #E9E8E0，边框 #D2D3CA，正文 #363D3D，次文 #707974，强调 #C47D3D（小字用 #8C4F20），成功 #527B58，警告 #C49A42，危险 #B55348，信息 #527F9C。网络：物品 #8B918D、液体 #478FB6、气体 #9275B1、电力 #C6A136、热 #C16C43、铁路 #665B4C；同时使用线型与图标。中文 Noto Sans SC，数字 JetBrains Mono，品牌 Barlow Condensed。4px 间距基准，0–2px 圆角，1px 边框，按钮32px，标题栏36–40px，物品格44px，快捷格48px，过渡100–180ms。浅色不等于纯白，避免 SaaS、渐变、毛玻璃、emoji、无意义装饰。
+组件：GameWindow、DockPanel、Button、Input、Select、ItemSlot、InventoryGrid、RecipeView、MachineStatus、PortIndicator、EnergyMeter、DataTable、Metric、ProgressBar、Minimap、NetworkLegend、EventLog。CSS Modules + CSS Variables，Radix 无样式交互，Lucide 功能图标，ECharts 统计，Motion 可选。所有组件有 hover/focus/disabled/error/loading/empty 状态，键盘可操作，文字对比度目标 WCAG AA。窗口拖动、缩放、吸附、折叠、层级和布局记忆；游戏不因窗口暂停。

@@ -1,0 +1,1474 @@
+[
+  {
+    "id": "workbench",
+    "name": "工作台",
+    "size": [
+      1,
+      1
+    ],
+    "powerKW": 0,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 0,
+        "y": 0,
+        "side": "east"
+      }
+    ],
+    "recipes": [
+      "planks",
+      "pipe",
+      "mine_build",
+      "gear_hand",
+      "generator_build",
+      "wire_hand",
+      "build_workbench",
+      "build_kiln",
+      "build_furnace",
+      "build_coke_oven",
+      "build_blast_furnace",
+      "build_industrial_furnace",
+      "build_steel_furnace",
+      "build_assembler",
+      "build_rolling_mill",
+      "build_refinery",
+      "build_chemical_plant",
+      "build_food_plant",
+      "build_warehouse",
+      "build_forestry",
+      "build_battery",
+      "build_farm",
+      "build_boiler",
+      "build_turbine",
+      "build_robot_station",
+      "build_rail_station",
+      "stone_pickaxe",
+      "stone_axe",
+      "stone_brick",
+      "wire_build",
+      "liquid_pipe_build",
+      "gas_pipe_build",
+      "heat_pipe_build",
+      "smart_pipe_build",
+      "build_heat_source",
+      "build_heat_exchanger",
+      "build_water_pump",
+      "build_solar_panel",
+      "build_wind_turbine",
+      "build_seeder",
+      "build_harvester",
+      "build_wall",
+      "build_turret",
+      "hand_ammo",
+      "repair_pack",
+      "hand_tracks",
+      "build_crusher",
+      "build_washer",
+      "build_construction_kiln",
+      "build_mixer",
+      "build_oil_well",
+      "build_electrolyzer",
+      "build_reactor",
+      "build_aluminum_smelter"
+    ]
+  },
+  {
+    "id": "kiln",
+    "name": "炭化炉",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 0,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      }
+    ],
+    "recipes": [
+      "charcoal"
+    ]
+  },
+  {
+    "id": "furnace",
+    "name": "简易熔炉",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 0,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      }
+    ],
+    "recipes": [
+      "iron",
+      "copper",
+      "silicon"
+    ]
+  },
+  {
+    "id": "coke_oven",
+    "name": "焦炉",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 20,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 1,
+        "side": "south"
+      }
+    ],
+    "recipes": [
+      "coke"
+    ]
+  },
+  {
+    "id": "blast_furnace",
+    "name": "高炉",
+    "size": [
+      3,
+      3
+    ],
+    "powerKW": 60,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 2,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 2,
+        "side": "south"
+      }
+    ],
+    "recipes": [
+      "simple_steel"
+    ]
+  },
+  {
+    "id": "industrial_furnace",
+    "name": "工业高炉",
+    "size": [
+      4,
+      4
+    ],
+    "powerKW": 120,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 3,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 3,
+        "side": "south"
+      },
+      {
+        "kind": "heat",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "north"
+      }
+    ],
+    "recipes": [
+      "pig_iron"
+    ]
+  },
+  {
+    "id": "steel_furnace",
+    "name": "炼钢炉",
+    "size": [
+      3,
+      3
+    ],
+    "powerKW": 100,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 2,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 2,
+        "side": "south"
+      },
+      {
+        "kind": "heat",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "north"
+      }
+    ],
+    "recipes": [
+      "steel"
+    ]
+  },
+  {
+    "id": "assembler",
+    "name": "装配机",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 30,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 1,
+        "side": "south"
+      },
+      {
+        "kind": "liquid",
+        "direction": "in",
+        "x": 1,
+        "y": 0,
+        "side": "north"
+      }
+    ],
+    "recipes": [
+      "gear",
+      "motor",
+      "circuit",
+      "freight_locomotive",
+      "blueprint_control",
+      "bearing",
+      "electrical_cable",
+      "controller",
+      "reactor_fuel",
+      "construction_robot"
+    ]
+  },
+  {
+    "id": "rolling_mill",
+    "name": "轧机",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 40,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 1,
+        "side": "south"
+      }
+    ],
+    "recipes": [
+      "plate",
+      "wire",
+      "steel_beam"
+    ]
+  },
+  {
+    "id": "refinery",
+    "name": "炼油厂",
+    "size": [
+      4,
+      4
+    ],
+    "powerKW": 100,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 3,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 3,
+        "side": "south"
+      },
+      {
+        "kind": "liquid",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "north"
+      },
+      {
+        "kind": "liquid",
+        "direction": "out",
+        "x": 3,
+        "y": 0,
+        "side": "north"
+      },
+      {
+        "kind": "gas",
+        "direction": "out",
+        "x": 3,
+        "y": 3,
+        "side": "south"
+      }
+    ],
+    "recipes": [
+      "refine"
+    ]
+  },
+  {
+    "id": "chemical_plant",
+    "name": "化工厂",
+    "size": [
+      3,
+      3
+    ],
+    "powerKW": 60,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 2,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 2,
+        "side": "south"
+      },
+      {
+        "kind": "liquid",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "north"
+      },
+      {
+        "kind": "liquid",
+        "direction": "out",
+        "x": 2,
+        "y": 0,
+        "side": "north"
+      }
+    ],
+    "recipes": [
+      "plastic",
+      "crude_lubricant"
+    ]
+  },
+  {
+    "id": "food_plant",
+    "name": "食品厂",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 20,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 1,
+        "side": "south"
+      }
+    ],
+    "recipes": [
+      "food"
+    ]
+  },
+  {
+    "id": "warehouse",
+    "name": "仓库",
+    "size": [
+      3,
+      3
+    ],
+    "powerKW": 0,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 2,
+        "y": 0,
+        "side": "east"
+      }
+    ],
+    "recipes": []
+  },
+  {
+    "id": "mine",
+    "name": "矿场",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 30,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 1,
+        "side": "south"
+      }
+    ],
+    "recipes": []
+  },
+  {
+    "id": "forestry",
+    "name": "林场",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 20,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 1,
+        "side": "south"
+      }
+    ],
+    "recipes": []
+  },
+  {
+    "id": "generator",
+    "name": "直燃发电机",
+    "size": [
+      3,
+      2
+    ],
+    "powerKW": 0,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 2,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "out",
+        "x": 2,
+        "y": 0,
+        "side": "north"
+      }
+    ],
+    "recipes": []
+  },
+  {
+    "id": "battery",
+    "name": "储能站",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 0,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "north"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "north"
+      }
+    ],
+    "recipes": []
+  },
+  {
+    "id": "farm",
+    "name": "农田",
+    "size": [
+      1,
+      1
+    ],
+    "powerKW": 0,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 0,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "liquid",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "north"
+      },
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "south"
+      }
+    ],
+    "recipes": []
+  },
+  {
+    "id": "boiler",
+    "name": "锅炉",
+    "size": [
+      3,
+      2
+    ],
+    "powerKW": 0,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 2,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "liquid",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "north"
+      },
+      {
+        "kind": "gas",
+        "direction": "out",
+        "x": 2,
+        "y": 1,
+        "side": "south"
+      },
+      {
+        "kind": "heat",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      }
+    ],
+    "recipes": []
+  },
+  {
+    "id": "turbine",
+    "name": "汽轮机",
+    "size": [
+      3,
+      3
+    ],
+    "powerKW": 0,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 2,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "gas",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "north"
+      },
+      {
+        "kind": "power",
+        "direction": "out",
+        "x": 2,
+        "y": 0,
+        "side": "north"
+      }
+    ],
+    "recipes": []
+  },
+  {
+    "id": "robot_station",
+    "name": "机器人站",
+    "size": [
+      3,
+      3
+    ],
+    "powerKW": 60,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 2,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 2,
+        "side": "south"
+      }
+    ],
+    "recipes": []
+  },
+  {
+    "id": "rail_station",
+    "name": "铁路站",
+    "size": [
+      6,
+      3
+    ],
+    "powerKW": 40,
+    "tier": 1,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 5,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 2,
+        "side": "south"
+      }
+    ],
+    "recipes": []
+  },
+  {
+    "id": "heat_source",
+    "name": "燃料加热炉",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 0,
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "heat",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      }
+    ],
+    "recipes": [],
+    "tier": 1
+  },
+  {
+    "id": "heat_exchanger",
+    "name": "热能换热器",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 0,
+    "ports": [
+      {
+        "kind": "heat",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "heat",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      }
+    ],
+    "recipes": [],
+    "tier": 1
+  },
+  {
+    "id": "water_pump",
+    "name": "取水泵",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 8,
+    "ports": [
+      {
+        "kind": "liquid",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 1,
+        "side": "south"
+      }
+    ],
+    "recipes": [],
+    "tier": 1
+  },
+  {
+    "id": "solar_panel",
+    "name": "光伏阵列",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 0,
+    "ports": [
+      {
+        "kind": "power",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      }
+    ],
+    "recipes": [],
+    "tier": 1
+  },
+  {
+    "id": "wind_turbine",
+    "name": "风机",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 0,
+    "ports": [
+      {
+        "kind": "power",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      }
+    ],
+    "recipes": [],
+    "tier": 1
+  },
+  {
+    "id": "seeder",
+    "name": "播种机",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 6,
+    "tier": 1,
+    "recipes": [],
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 1,
+        "side": "south"
+      }
+    ]
+  },
+  {
+    "id": "harvester",
+    "name": "收割机",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 8,
+    "tier": 1,
+    "recipes": [],
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 1,
+        "side": "south"
+      }
+    ]
+  },
+  {
+    "id": "wall",
+    "name": "工区围墙",
+    "size": [
+      1,
+      1
+    ],
+    "powerKW": 0,
+    "tier": 1,
+    "recipes": [],
+    "ports": []
+  },
+  {
+    "id": "turret",
+    "name": "防御塔",
+    "size": [
+      1,
+      1
+    ],
+    "powerKW": 14,
+    "tier": 1,
+    "recipes": [],
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 0,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "south"
+      }
+    ]
+  },
+  {
+    "id": "crusher",
+    "name": "破碎机",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 24,
+    "tier": 1,
+    "recipes": [
+      "concentrate_dry"
+    ],
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 1,
+        "side": "south"
+      }
+    ]
+  },
+  {
+    "id": "washer",
+    "name": "洗选机",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 32,
+    "tier": 1,
+    "recipes": [
+      "concentrate_wet"
+    ],
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 1,
+        "side": "south"
+      },
+      {
+        "kind": "liquid",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "north"
+      }
+    ]
+  },
+  {
+    "id": "construction_kiln",
+    "name": "工业窑炉",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 30,
+    "tier": 1,
+    "recipes": [
+      "lime",
+      "cement",
+      "glass"
+    ],
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 1,
+        "side": "south"
+      },
+      {
+        "kind": "heat",
+        "direction": "in",
+        "x": 1,
+        "y": 0,
+        "side": "north"
+      }
+    ]
+  },
+  {
+    "id": "mixer",
+    "name": "搅拌机",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 20,
+    "tier": 1,
+    "recipes": [
+      "concrete"
+    ],
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 1,
+        "side": "south"
+      },
+      {
+        "kind": "liquid",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "north"
+      }
+    ]
+  },
+  {
+    "id": "oil_well",
+    "name": "油井",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 38,
+    "tier": 1,
+    "recipes": [],
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 1,
+        "side": "south"
+      },
+      {
+        "kind": "liquid",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "north"
+      }
+    ]
+  },
+  {
+    "id": "electrolyzer",
+    "name": "电解机",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 44,
+    "tier": 1,
+    "recipes": [
+      "electrolysis"
+    ],
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 1,
+        "side": "south"
+      },
+      {
+        "kind": "liquid",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "north"
+      },
+      {
+        "kind": "gas",
+        "direction": "out",
+        "x": 1,
+        "y": 1,
+        "side": "south"
+      }
+    ]
+  },
+  {
+    "id": "reactor",
+    "name": "反应堆",
+    "size": [
+      4,
+      4
+    ],
+    "powerKW": 0,
+    "tier": 1,
+    "recipes": [],
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 3,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "heat",
+        "direction": "out",
+        "x": 3,
+        "y": 3,
+        "side": "south"
+      }
+    ]
+  },
+  {
+    "id": "aluminum_smelter",
+    "name": "铝熔炉",
+    "size": [
+      2,
+      2
+    ],
+    "powerKW": 60,
+    "tier": 1,
+    "recipes": [
+      "aluminum"
+    ],
+    "ports": [
+      {
+        "kind": "item",
+        "direction": "in",
+        "x": 0,
+        "y": 0,
+        "side": "west"
+      },
+      {
+        "kind": "item",
+        "direction": "out",
+        "x": 1,
+        "y": 0,
+        "side": "east"
+      },
+      {
+        "kind": "power",
+        "direction": "in",
+        "x": 0,
+        "y": 1,
+        "side": "south"
+      },
+      {
+        "kind": "heat",
+        "direction": "in",
+        "x": 1,
+        "y": 0,
+        "side": "north"
+      }
+    ]
+  }
+]

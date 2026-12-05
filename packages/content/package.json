@@ -1,0 +1,9 @@
+{
+  "name": "@ie/content",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {}
+}

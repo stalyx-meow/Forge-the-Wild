@@ -1,0 +1,20 @@
+{
+  "name": "@ie/client",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "pixi.js": "8.14.3",
+    "react": "19.2.1",
+    "react-dom": "19.2.1",
+    "lucide-react": "0.555.0",
+    "@ie/protocol": "workspace:*",
+    "@ie/content": "workspace:*",
+    "@ie/simulation": "workspace:*",
+    "@ie/ui-kit": "workspace:*",
+    "@ie/world": "workspace:*"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build"
+  }
+}

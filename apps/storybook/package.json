@@ -1,0 +1,16 @@
+{
+  "name": "@ie/storybook",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "storybook": "10.1.4",
+    "@storybook/react-vite": "10.1.4",
+    "react": "19.2.1",
+    "react-dom": "19.2.1",
+    "@ie/ui-kit": "workspace:*"
+  },
+  "scripts": {
+    "dev": "storybook dev -p 6006 --ci",
+    "build": "storybook build -o dist"
+  }
+}

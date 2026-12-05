@@ -1,0 +1,13 @@
+{
+  "name": "@ie/simulation",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@ie/protocol": "workspace:*",
+    "@ie/content": "workspace:*",
+    "@ie/world": "workspace:*"
+  }
+}
